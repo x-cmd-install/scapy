@@ -30,7 +30,7 @@ Overall score: **7.8 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (2/10) — Found 5/22 approved changesets -- score normalized to 2
+- **Code-Review** (2/10) — Found 7/24 approved changesets -- score normalized to 2
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,719 · **Forks**: 2,303 · **Open issues**: 1,796 · **Contributors**: 499
+- **Stars**: 12,721 · **Forks**: 2,308 · **Open issues**: 1,796 · **Contributors**: 499
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 2909 · **Open PRs**: 83 · **Closed issues**: 1736 · **Open issues**: 60 · **Commits**: 7161
+- **Releases**: 17 · **Merged PRs**: 2909 · **Open PRs**: 86 · **Closed issues**: 1736 · **Open issues**: 60 · **Commits**: 7161
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 34 | 17 | 1 | 4 | 58 |
-| last60d | 2026-10-01 | 1 | 65 | 21 | 7 | 4 | 91 |
-| 90d | 2026-09-01 | 1 | 116 | 23 | 12 | 5 | 212 |
-| last180d | 2026-06-03 | 1 | 205 | 36 | 24 | 6 | 326 |
-| 360d | 2025-12-05 | 2 | 274 | 46 | 47 | 11 | 416 |
-| last720d | 2024-12-10 | 2 | 434 | 53 | 123 | 21 | 592 |
+| 30d | 2026-11-01 | 0 | 33 | 20 | 1 | 4 | 58 |
+| last60d | 2026-10-02 | 1 | 65 | 24 | 7 | 4 | 91 |
+| 90d | 2026-09-02 | 1 | 114 | 26 | 12 | 5 | 212 |
+| last180d | 2026-06-04 | 1 | 205 | 39 | 24 | 6 | 326 |
+| 360d | 2025-12-06 | 2 | 274 | 49 | 47 | 11 | 416 |
+| last720d | 2024-12-11 | 2 | 434 | 56 | 122 | 21 | 590 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for scapy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:54:40Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T17:17:03Z._

@@ -30,7 +30,7 @@ x install scapy
 
 评分最低的几项:
 
-- **Code-Review** (2/10) — Found 5/22 approved changesets -- score normalized to 2
+- **Code-Review** (2/10) — Found 7/24 approved changesets -- score normalized to 2
 - **Packaging** (-1/10) — packaging workflow not detected
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
 
@@ -47,22 +47,22 @@ x install scapy
 
 ## 流行度
 
-- **Star**: 12,719 · **Fork**: 2,303 · **开放 issue**: 1,796 · **贡献者**: 499
+- **Star**: 12,721 · **Fork**: 2,308 · **开放 issue**: 1,796 · **贡献者**: 499
 
 ## 累计统计
 
-- **发布数**: 17 · **已合并 PR**: 2909 · **开放 PR**: 83 · **已关闭 issue**: 1736 · **开放 issue**: 60 · **提交数**: 7161
+- **发布数**: 17 · **已合并 PR**: 2909 · **开放 PR**: 86 · **已关闭 issue**: 1736 · **开放 issue**: 60 · **提交数**: 7161
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 34 | 17 | 1 | 4 | 58 |
-| last60d | 2026-10-01 | 1 | 65 | 21 | 7 | 4 | 91 |
-| 90d | 2026-09-01 | 1 | 116 | 23 | 12 | 5 | 212 |
-| last180d | 2026-06-03 | 1 | 205 | 36 | 24 | 6 | 326 |
-| 360d | 2025-12-05 | 2 | 274 | 46 | 47 | 11 | 416 |
-| last720d | 2024-12-10 | 2 | 434 | 53 | 123 | 21 | 592 |
+| 30d | 2026-11-01 | 0 | 33 | 20 | 1 | 4 | 58 |
+| last60d | 2026-10-02 | 1 | 65 | 24 | 7 | 4 | 91 |
+| 90d | 2026-09-02 | 1 | 114 | 26 | 12 | 5 | 212 |
+| last180d | 2026-06-04 | 1 | 205 | 39 | 24 | 6 | 326 |
+| 360d | 2025-12-06 | 2 | 274 | 49 | 47 | 11 | 416 |
+| last720d | 2024-12-11 | 2 | 434 | 56 | 122 | 21 | 590 |
 
 ## 改进这些数据
 
@@ -73,4 +73,4 @@ scapy 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T08:54:40Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T17:17:04Z._
