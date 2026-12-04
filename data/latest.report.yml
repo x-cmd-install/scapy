@@ -7,7 +7,7 @@ about:
   latestVersion: "v2.8.0"
   latestRelease: "v2.8.0"
   latestPrerelease: ""
-  collectedAt: 2026-12-02T22:55:16Z
+  collectedAt: 2026-12-04T02:28:11Z
 timeline:
   created: 2015-10-01
   lastCommit: 2026-12-01
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-10-02
   lastPrerelease: 
 popularity:
-  star: 12725
+  star: 12726
   watcher: 220
   fork: 2307
   release: 17
@@ -30,31 +30,31 @@ language:
 totalBytes: 10361759
 recent:
   last30d:
-    since: 2026-11-02
+    since: 2026-11-04
     release: 0
-    mergedPR: 33
+    mergedPR: 27
     openPR: 21
     closedIssue: 1
     openIssue: 4
     commit: 59
   last60d:
-    since: 2026-10-03
+    since: 2026-10-05
     release: 0
-    mergedPR: 65
-    openPR: 25
-    closedIssue: 7
+    mergedPR: 63
+    openPR: 23
+    closedIssue: 6
     openIssue: 4
     commit: 92
   last90d:
-    since: 2026-09-03
+    since: 2026-09-05
     release: 1
-    mergedPR: 113
+    mergedPR: 112
     openPR: 27
     closedIssue: 12
     openIssue: 5
     commit: 213
   last180d:
-    since: 2026-06-05
+    since: 2026-06-07
     release: 1
     mergedPR: 206
     openPR: 40
@@ -62,7 +62,7 @@ recent:
     openIssue: 6
     commit: 327
   last360d:
-    since: 2025-12-07
+    since: 2025-12-09
     release: 2
     mergedPR: 275
     openPR: 49
@@ -70,9 +70,9 @@ recent:
     openIssue: 11
     commit: 417
   last720d:
-    since: 2024-12-12
+    since: 2024-12-14
     release: 2
-    mergedPR: 435
+    mergedPR: 434
     openPR: 56
     closedIssue: 122
     openIssue: 21
@@ -86,7 +86,7 @@ total:
   commit: 7162
 ---
 path: /home/runner/.x-repo/github.com/secdev/scapy
-collectedAt: 2026-12-02T22:55:27Z
+collectedAt: 2026-12-04T02:28:21Z
 loc:
   Python:
     code: 220474
