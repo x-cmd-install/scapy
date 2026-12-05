@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,726 · **Forks**: 2,307 · **Open issues**: 1,796 · **Contributors**: 500
+- **Stars**: 12,724 · **Forks**: 2,308 · **Open issues**: 1,796 · **Contributors**: 500
 
 ## Totals (cumulative)
 
@@ -57,12 +57,30 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 0 | 27 | 21 | 1 | 4 | 59 |
-| last60d | 2026-10-05 | 0 | 63 | 23 | 6 | 4 | 92 |
-| 90d | 2026-09-05 | 1 | 112 | 27 | 12 | 5 | 213 |
-| last180d | 2026-06-07 | 1 | 206 | 40 | 24 | 6 | 327 |
-| 360d | 2025-12-09 | 2 | 275 | 49 | 47 | 11 | 417 |
-| last720d | 2024-12-14 | 2 | 434 | 56 | 122 | 21 | 588 |
+| 30d | 2026-11-05 | 0 | 27 | 21 | 1 | 4 | 59 |
+| last60d | 2026-10-06 | 0 | 62 | 23 | 6 | 4 | 92 |
+| 90d | 2026-09-06 | 1 | 112 | 27 | 12 | 5 | 213 |
+| last180d | 2026-06-08 | 1 | 206 | 40 | 24 | 6 | 327 |
+| 360d | 2025-12-10 | 2 | 275 | 49 | 46 | 11 | 417 |
+| last720d | 2024-12-15 | 2 | 433 | 56 | 122 | 21 | 588 |
+
+## Distribution status
+
+Reported by **146** distros on [repology.org](https://repology.org/project/scapy). **39** are ✅ on the latest upstream release, **90** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.8.0` | ✅ latest |
+| Debian 14 | `2.8.0` | ✅ latest |
+| Debian 13 | `2.6.1` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.7.0` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.5.0` | ⚠️ outdated |
+| Arch | `2.8.0` | ✅ latest |
+| Fedora rawhide | `2.7.0` | ⚠️ outdated |
+| Nix unstable | `2.8.0` | ✅ latest |
+| Void | `2.8.0` | ✅ latest |
+| Alpine edge | `2.8.0` | ✅ latest |
+| openSUSE Tumbleweed | `2.8.0` | ✅ latest |
 
 ## Improve this data
 
@@ -73,4 +91,4 @@ Install metadata for scapy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T02:28:41Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:58:08Z._
