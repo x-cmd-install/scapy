@@ -14,11 +14,11 @@ x install scapy
 
 ## Code insight
 
-Total: **231,079** lines of code across **476** files in the top 5 languages.
+Total: **231,100** lines of code across **476** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 220,474 | 18,737 | 36,424 | 411 |
+| Python | 220,495 | 18,745 | 36,425 | 411 |
 | ReStructuredText | 8,687 | 0 | 3,319 | 35 |
 | Svg | 864 | 28 | 34 | 20 |
 | Jupyter | 302 | 198 | 78 | 7 |
@@ -43,26 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.8.0` (2026-10-02)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-07
 
 ## Popularity
 
-- **Stars**: 12,724 · **Forks**: 2,309 · **Open issues**: 1,796 · **Contributors**: 500
+- **Stars**: 12,726 · **Forks**: 2,311 · **Open issues**: 1,797 · **Contributors**: 501
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 2910 · **Open PRs**: 88 · **Closed issues**: 1736 · **Open issues**: 60 · **Commits**: 7162
+- **Releases**: 17 · **Merged PRs**: 2913 · **Open PRs**: 87 · **Closed issues**: 1736 · **Open issues**: 61 · **Commits**: 7165
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 26 | 23 | 1 | 4 | 59 |
-| last60d | 2026-10-07 | 0 | 60 | 25 | 6 | 4 | 92 |
-| 90d | 2026-09-07 | 1 | 111 | 29 | 12 | 5 | 213 |
-| last180d | 2026-06-09 | 1 | 206 | 42 | 24 | 6 | 327 |
-| 360d | 2025-12-11 | 2 | 275 | 51 | 46 | 11 | 417 |
-| last720d | 2024-12-16 | 2 | 430 | 58 | 122 | 21 | 588 |
+| 30d | 2026-11-08 | 0 | 28 | 22 | 1 | 5 | 28 |
+| last60d | 2026-10-09 | 0 | 63 | 24 | 5 | 5 | 91 |
+| 90d | 2026-09-09 | 1 | 107 | 28 | 12 | 6 | 144 |
+| last180d | 2026-06-11 | 1 | 206 | 41 | 24 | 7 | 324 |
+| 360d | 2025-12-13 | 2 | 278 | 50 | 45 | 12 | 420 |
+| last720d | 2024-12-18 | 2 | 432 | 57 | 121 | 22 | 591 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for scapy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:36:43Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:24:00Z._
