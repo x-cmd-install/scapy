@@ -1,5 +1,49 @@
-- repo: raspbian_testing
-  subrepo: main
+- repo: almalinux_9
+  subrepo: AppStream
+  srcname: scapy
+  binnames:
+    - python3-scapy
+  visiblename: scapy
+  version: 2.6.1
+  origversion: 2.6.1-1.el9
+  status: outdated
+  summary: Interactive packet manipulation tool and network scanner
+  maintainers:
+    - packager@almalinux.org
+  licenses:
+    - GPLv2
+  categories:
+    - Unspecified
+- repo: eurolinux_9
+  subrepo: appstream
+  srcname: scapy
+  binnames:
+    - python3-scapy
+  visiblename: scapy
+  version: 2.5.0
+  origversion: 2.5.0-1.el9
+  status: outdated
+  summary: Interactive packet manipulation tool and network scanner
+  licenses:
+    - GPLv2
+  categories:
+    - Unspecified
+- repo: eurolinux_9
+  subrepo: baseos
+  srcname: scapy
+  binnames:
+    - python3-scapy
+  visiblename: scapy
+  version: 2.4.4
+  origversion: 2.4.4-5.el9
+  status: legacy
+  summary: Interactive packet manipulation tool and network scanner
+  licenses:
+    - GPLv2
+  categories:
+    - Unspecified
+- repo: devuan_unstable
+  subrepo: unstable/main
   srcname: scapy
   binnames:
     - python3-scapy
@@ -13,21 +57,41 @@
     - raphael@offensive-security.com
   categories:
     - net
-- repo: kali_rolling
-  subrepo: main
+- repo: pureos_byzantium
+  subrepo: byzantium/main
   srcname: scapy
   binnames:
     - python3-scapy
   visiblename: scapy
-  version: 2.8.0
-  origversion: 2.8.0+dfsg-1
-  status: newest
+  version: 2.4.4
+  origversion: 2.4.4-4
+  status: outdated
+  maintainers:
+    - team+pkg-security@tracker.debian.org
+    - raphael@offensive-security.com
+  categories:
+    - python
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: scapy
+  binnames:
+    - python3-scapy
+  visiblename: scapy
+  version: 2.6.1
+  origversion: 2.6.1+dfsg-1
+  status: outdated
   maintainers:
     - team+pkg-security@tracker.debian.org
     - charlesmelara@riseup.net
     - raphael@offensive-security.com
   categories:
-    - net
+    - python
+- repo: aix_osp
+  srcname: scapy
+  visiblename: scapy
+  version: 2.3.1
+  origversion: 2.3.1-1
+  status: outdated
 - repo: aix_osp
   srcname: scapy
   visiblename: scapy
@@ -58,28 +122,6 @@
   version: 2.3.0
   origversion: 2.3.0-1
   status: legacy
-- repo: aix_osp
-  srcname: scapy
-  visiblename: scapy
-  version: 2.3.1
-  origversion: 2.3.1-1
-  status: outdated
-- repo: almalinux_9
-  subrepo: AppStream
-  srcname: scapy
-  binnames:
-    - python3-scapy
-  visiblename: scapy
-  version: 2.6.1
-  origversion: 2.6.1-1.el9
-  status: outdated
-  summary: Interactive packet manipulation tool and network scanner
-  maintainers:
-    - packager@almalinux.org
-  licenses:
-    - GPLv2
-  categories:
-    - Unspecified
 - repo: alpine_3_18
   subrepo: community
   srcname: scapy
@@ -729,21 +771,6 @@
     - raphael@offensive-security.com
   categories:
     - net
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: scapy
-  binnames:
-    - python3-scapy
-  visiblename: scapy
-  version: 2.8.0
-  origversion: 2.8.0+dfsg-1
-  status: newest
-  maintainers:
-    - team+pkg-security@tracker.debian.org
-    - charlesmelara@riseup.net
-    - raphael@offensive-security.com
-  categories:
-    - net
 - repo: epel_7
   srcname: scapy
   visiblename: scapy
@@ -768,34 +795,6 @@
     - Unspecified
 - repo: eurolinux_9
   subrepo: appstream
-  srcname: scapy
-  binnames:
-    - python3-scapy
-  visiblename: scapy
-  version: 2.4.4
-  origversion: 2.4.4-5.el9
-  status: legacy
-  summary: Interactive packet manipulation tool and network scanner
-  licenses:
-    - GPLv2
-  categories:
-    - Unspecified
-- repo: eurolinux_9
-  subrepo: appstream
-  srcname: scapy
-  binnames:
-    - python3-scapy
-  visiblename: scapy
-  version: 2.5.0
-  origversion: 2.5.0-1.el9
-  status: outdated
-  summary: Interactive packet manipulation tool and network scanner
-  licenses:
-    - GPLv2
-  categories:
-    - Unspecified
-- repo: eurolinux_9
-  subrepo: baseos
   srcname: scapy
   binnames:
     - python3-scapy
@@ -992,6 +991,21 @@
   summary: Scapy is a powerful interactive packet manipulation program
   licenses:
     - GPLv2
+- repo: kali_rolling
+  subrepo: main
+  srcname: scapy
+  binnames:
+    - python3-scapy
+  visiblename: scapy
+  version: 2.8.0
+  origversion: 2.8.0+dfsg-1
+  status: newest
+  maintainers:
+    - team+pkg-security@tracker.debian.org
+    - charlesmelara@riseup.net
+    - raphael@offensive-security.com
+  categories:
+    - net
 - repo: liguros_stable
   srcname: net-analyzer/scapy
   visiblename: net-analyzer/scapy
@@ -1185,23 +1199,23 @@
 - repo: manjaro_stable
   subrepo: extra
   srcname: scapy
-  binname: scapy
-  visiblename: scapy
+  binname: python-scapy
+  visiblename: python-scapy
   version: 2.8.0
   origversion: 2.8.0-1
   status: newest
-  summary: Powerful interactive packet manipulation program written in Python (tools)
+  summary: Powerful interactive packet manipulation program written in Python (library)
   licenses:
     - GPL-2.0-only
 - repo: manjaro_stable
   subrepo: extra
   srcname: scapy
-  binname: python-scapy
-  visiblename: python-scapy
+  binname: scapy
+  visiblename: scapy
   version: 2.8.0
   origversion: 2.8.0-1
   status: newest
-  summary: Powerful interactive packet manipulation program written in Python (library)
+  summary: Powerful interactive packet manipulation program written in Python (tools)
   licenses:
     - GPL-2.0-only
 - repo: manjaro_testing
@@ -1229,23 +1243,23 @@
 - repo: manjaro_unstable
   subrepo: extra
   srcname: scapy
-  binname: scapy
-  visiblename: scapy
-  version: 2.8.0
-  origversion: 2.8.0-1
-  status: newest
-  summary: Powerful interactive packet manipulation program written in Python (tools)
-  licenses:
-    - GPL-2.0-only
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: scapy
   binname: python-scapy
   visiblename: python-scapy
   version: 2.8.0
   origversion: 2.8.0-1
   status: newest
   summary: Powerful interactive packet manipulation program written in Python (library)
+  licenses:
+    - GPL-2.0-only
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: scapy
+  binname: scapy
+  visiblename: scapy
+  version: 2.8.0
+  origversion: 2.8.0-1
+  status: newest
+  summary: Powerful interactive packet manipulation program written in Python (tools)
   licenses:
     - GPL-2.0-only
 - repo: nix_stable_24_05
@@ -1333,19 +1347,6 @@
   categories:
     - python312Packages
 - repo: nix_stable_25_11
-  srcname: python313Packages.scapy
-  visiblename: python3.13-scapy
-  version: 2.6.1
-  origversion: null
-  status: outdated
-  summary: Python-based network packet manipulation program and library
-  maintainers:
-    - bjorn.forsman@gmail.com
-  licenses:
-    - GPL-2.0-only
-  categories:
-    - python313Packages
-- repo: nix_stable_25_11
   srcname: python312Packages.scapy
   visiblename: python3.12-scapy
   version: 2.6.1
@@ -1358,6 +1359,19 @@
     - GPL-2.0-only
   categories:
     - python312Packages
+- repo: nix_stable_25_11
+  srcname: python313Packages.scapy
+  visiblename: python3.13-scapy
+  version: 2.6.1
+  origversion: null
+  status: outdated
+  summary: Python-based network packet manipulation program and library
+  maintainers:
+    - bjorn.forsman@gmail.com
+  licenses:
+    - GPL-2.0-only
+  categories:
+    - python313Packages
 - repo: nix_stable_26_05
   srcname: python313Packages.scapy
   visiblename: scapy
@@ -1411,19 +1425,6 @@
   categories:
     - python313Packages
 - repo: nix_unstable
-  srcname: python314Packages.scapy
-  visiblename: scapy
-  version: 2.8.0
-  origversion: null
-  status: newest
-  summary: Python-based network packet manipulation program and library
-  maintainers:
-    - bjorn.forsman@gmail.com
-  licenses:
-    - GPL-2.0-only
-  categories:
-    - python314Packages
-- repo: nix_unstable
   srcname: python313Packages.scapy
   visiblename: scapy
   version: 2.8.0
@@ -1436,6 +1437,19 @@
     - GPL-2.0-only
   categories:
     - python313Packages
+- repo: nix_unstable
+  srcname: python314Packages.scapy
+  visiblename: scapy
+  version: 2.8.0
+  origversion: null
+  status: newest
+  summary: Python-based network packet manipulation program and library
+  maintainers:
+    - bjorn.forsman@gmail.com
+  licenses:
+    - GPL-2.0-only
+  categories:
+    - python314Packages
 - repo: openbsd
   srcname: net/scapy
   binname: scapy
@@ -1612,35 +1626,6 @@
     - pkgsrc-users@netbsd.org
   categories:
     - net
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: scapy
-  binnames:
-    - python3-scapy
-  visiblename: scapy
-  version: 2.4.4
-  origversion: 2.4.4-4
-  status: outdated
-  maintainers:
-    - team+pkg-security@tracker.debian.org
-    - raphael@offensive-security.com
-  categories:
-    - python
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: scapy
-  binnames:
-    - python3-scapy
-  visiblename: scapy
-  version: 2.6.1
-  origversion: 2.6.1+dfsg-1
-  status: outdated
-  maintainers:
-    - team+pkg-security@tracker.debian.org
-    - charlesmelara@riseup.net
-    - raphael@offensive-security.com
-  categories:
-    - python
 - repo: pypi
   srcname: scapy
   binname: scapy
@@ -1672,6 +1657,21 @@
   version: 2.6.1
   origversion: 2.6.1+dfsg-1
   status: outdated
+  maintainers:
+    - team+pkg-security@tracker.debian.org
+    - charlesmelara@riseup.net
+    - raphael@offensive-security.com
+  categories:
+    - net
+- repo: raspbian_testing
+  subrepo: main
+  srcname: scapy
+  binnames:
+    - python3-scapy
+  visiblename: scapy
+  version: 2.8.0
+  origversion: 2.8.0+dfsg-1
+  status: newest
   maintainers:
     - team+pkg-security@tracker.debian.org
     - charlesmelara@riseup.net
@@ -1947,12 +1947,3 @@
     - orphan@voidlinux.org
   licenses:
     - GPL-2.0-only
-- repo: wikidata
-  srcname: Q2645567
-  visiblename: Scapy
-  version: 2.8.0
-  origversion: null
-  status: newest
-  summary: Python-based interactive packet manipulation program & library
-  licenses:
-    - GNU General Public License, version 2.0
