@@ -14,11 +14,11 @@ x install scapy
 
 ## Code insight
 
-Total: **234,715** lines of code across **481** files in the top 5 languages.
+Total: **234,720** lines of code across **481** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 224,110 | 18,974 | 36,819 | 416 |
+| Python | 224,115 | 18,976 | 36,819 | 416 |
 | ReStructuredText | 8,687 | 0 | 3,319 | 35 |
 | Svg | 864 | 28 | 34 | 20 |
 | Jupyter | 302 | 198 | 78 | 7 |
@@ -43,44 +43,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.8.0` (2026-10-02)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-23
 
 ## Popularity
 
-- **Stars**: 12,751 · **Forks**: 2,325 · **Open issues**: 1,797 · **Contributors**: 507
+- **Stars**: 12,750 · **Forks**: 2,325 · **Open issues**: 1,800 · **Contributors**: 512
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 2926 · **Open PRs**: 104 · **Closed issues**: 1743 · **Open issues**: 54 · **Commits**: 7179
+- **Releases**: 17 · **Merged PRs**: 2933 · **Open PRs**: 103 · **Closed issues**: 1745 · **Open issues**: 55 · **Commits**: 7187
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 19 | 30 | 2 | 1 | 23 |
-| last60d | 2026-10-24 | 0 | 62 | 41 | 5 | 2 | 91 |
-| 90d | 2026-09-24 | 1 | 93 | 45 | 13 | 2 | 121 |
-| last180d | 2026-06-26 | 1 | 212 | 57 | 26 | 4 | 331 |
-| 360d | 2025-12-28 | 1 | 289 | 67 | 45 | 9 | 431 |
-| last720d | 2025-01-02 | 2 | 439 | 74 | 122 | 18 | 598 |
-
-## Distribution status
-
-Reported by **148** distros on [repology.org](https://repology.org/project/scapy). **41** are ✅ on the latest upstream release, **90** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.8.0` | ✅ latest |
-| Debian 14 | `2.8.0` | ✅ latest |
-| Debian 13 | `2.6.1` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.7.0` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.5.0` | ⚠️ outdated |
-| Arch | `2.8.0` | ✅ latest |
-| Fedora rawhide | `2.7.0` | ⚠️ outdated |
-| Nix unstable | `2.8.0` | ✅ latest |
-| Void | `2.8.0` | ✅ latest |
-| Alpine edge | `2.8.0` | ✅ latest |
-| openSUSE Tumbleweed | `2.8.0` | ✅ latest |
+| 30d | 2026-11-24 | 0 | 26 | 29 | 3 | 3 | 31 |
+| last60d | 2026-10-25 | 0 | 67 | 39 | 6 | 4 | 99 |
+| 90d | 2026-09-25 | 1 | 100 | 44 | 14 | 4 | 129 |
+| last180d | 2026-06-27 | 1 | 218 | 55 | 28 | 5 | 339 |
+| 360d | 2025-12-29 | 1 | 296 | 66 | 47 | 10 | 439 |
+| last720d | 2025-01-03 | 2 | 445 | 73 | 120 | 19 | 605 |
 
 ## Improve this data
 
@@ -91,4 +73,4 @@ Install metadata for scapy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T06:05:28Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T06:13:24Z._
