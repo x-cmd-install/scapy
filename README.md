@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 12,750 · **Forks**: 2,325 · **Open issues**: 1,800 · **Contributors**: 512
+- **Stars**: 12,757 · **Forks**: 2,327 · **Open issues**: 1,800 · **Contributors**: 512
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 2933 · **Open PRs**: 103 · **Closed issues**: 1745 · **Open issues**: 55 · **Commits**: 7187
+- **Releases**: 17 · **Merged PRs**: 2933 · **Open PRs**: 106 · **Closed issues**: 1745 · **Open issues**: 55 · **Commits**: 7187
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 26 | 29 | 3 | 3 | 31 |
-| last60d | 2026-10-25 | 0 | 67 | 39 | 6 | 4 | 99 |
-| 90d | 2026-09-25 | 1 | 100 | 44 | 14 | 4 | 129 |
-| last180d | 2026-06-27 | 1 | 218 | 55 | 28 | 5 | 339 |
-| 360d | 2025-12-29 | 1 | 296 | 66 | 47 | 10 | 439 |
-| last720d | 2025-01-03 | 2 | 445 | 73 | 120 | 19 | 605 |
+| 30d | 2026-11-25 | 0 | 25 | 32 | 3 | 3 | 31 |
+| last60d | 2026-10-26 | 0 | 67 | 42 | 6 | 4 | 99 |
+| 90d | 2026-09-26 | 1 | 100 | 47 | 12 | 4 | 129 |
+| last180d | 2026-06-28 | 1 | 216 | 58 | 28 | 5 | 339 |
+| 360d | 2025-12-30 | 1 | 295 | 69 | 47 | 10 | 439 |
+| last720d | 2025-01-04 | 2 | 443 | 76 | 120 | 19 | 605 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for scapy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T06:13:24Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T06:01:11Z._
