@@ -14,11 +14,11 @@ x install scapy
 
 ## Code insight
 
-Total: **234,720** lines of code across **481** files in the top 5 languages.
+Total: **234,726** lines of code across **481** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 224,115 | 18,976 | 36,819 | 416 |
+| Python | 224,121 | 18,980 | 36,819 | 416 |
 | ReStructuredText | 8,687 | 0 | 3,319 | 35 |
 | Svg | 864 | 28 | 34 | 20 |
 | Jupyter | 302 | 198 | 78 | 7 |
@@ -43,7 +43,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.8.0` (2026-10-02)
-- **Last commit**: 2026-12-25
+- **Last commit**: 2026-12-29
 
 ## Popularity
 
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 17 · **Merged PRs**: 2934 · **Open PRs**: 112 · **Closed issues**: 1746 · **Open issues**: 55 · **Commits**: 7188
+- **Releases**: 17 · **Merged PRs**: 2935 · **Open PRs**: 112 · **Closed issues**: 1746 · **Open issues**: 55 · **Commits**: 7189
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 21 | 36 | 3 | 2 | 26 |
-| last60d | 2026-10-30 | 0 | 62 | 48 | 6 | 4 | 91 |
-| 90d | 2026-09-30 | 1 | 93 | 52 | 12 | 4 | 119 |
-| last180d | 2026-07-02 | 1 | 214 | 64 | 27 | 5 | 332 |
-| 360d | 2026-01-03 | 1 | 296 | 74 | 48 | 10 | 439 |
-| last720d | 2025-01-08 | 2 | 440 | 82 | 120 | 19 | 605 |
+| 30d | 2026-11-30 | 0 | 21 | 36 | 3 | 2 | 27 |
+| last60d | 2026-10-31 | 0 | 60 | 48 | 6 | 4 | 92 |
+| 90d | 2026-10-01 | 1 | 91 | 52 | 12 | 4 | 120 |
+| last180d | 2026-07-03 | 1 | 214 | 63 | 27 | 5 | 333 |
+| 360d | 2026-01-04 | 1 | 297 | 74 | 48 | 10 | 440 |
+| last720d | 2025-01-09 | 2 | 441 | 82 | 120 | 19 | 605 |
 
 ## Improve this data
 
@@ -73,4 +73,4 @@ Install metadata for scapy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T07:11:32Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T06:29:32Z._
