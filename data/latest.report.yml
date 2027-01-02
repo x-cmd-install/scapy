@@ -2,20 +2,20 @@ about:
   description: "Scapy: the Python-based interactive packet manipulation program & library."
   license: GPL-2.0
   homepage: https://scapy.net
-  head: 95114df
+  head: f147608
   archived: false
   latestVersion: "v2.8.0"
   latestRelease: "v2.8.0"
   latestPrerelease: ""
-  collectedAt: 2027-01-01T06:56:02Z
+  collectedAt: 2027-01-02T06:17:29Z
 timeline:
   created: 2015-10-01
-  lastCommit: 2026-12-30
+  lastCommit: 2027-01-01
   lastVersion: 2026-10-02
   lastRelease: 2026-10-02
   lastPrerelease: 
 popularity:
-  star: 12769
+  star: 12770
   watcher: 217
   fork: 2333
   release: 17
@@ -23,74 +23,74 @@ popularity:
   pullRequest: 3579
   issue: 1801
 language:
-  Python: 10501055
+  Python: 10501346
   Shell: 12321
   PowerShell: 5424
   Batchfile: 1291
-totalBytes: 10520091
+totalBytes: 10520382
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
-    mergedPR: 21
-    openPR: 36
+    mergedPR: 22
+    openPR: 35
     closedIssue: 3
     openIssue: 2
-    commit: 31
+    commit: 32
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 0
-    mergedPR: 62
-    openPR: 48
+    mergedPR: 59
+    openPR: 47
     closedIssue: 6
     openIssue: 4
-    commit: 96
+    commit: 97
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 0
     mergedPR: 94
-    openPR: 52
+    openPR: 50
     closedIssue: 12
     openIssue: 4
-    commit: 124
+    commit: 125
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 1
     mergedPR: 218
-    openPR: 63
+    openPR: 62
     closedIssue: 26
     openIssue: 5
-    commit: 337
+    commit: 338
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 1
-    mergedPR: 300
-    openPR: 73
+    mergedPR: 301
+    openPR: 72
     closedIssue: 47
     openIssue: 10
-    commit: 444
+    commit: 445
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 2
     mergedPR: 444
-    openPR: 82
+    openPR: 81
     closedIssue: 119
     openIssue: 19
-    commit: 608
+    commit: 609
 total:
   release: 17
-  mergedPR: 2939
-  openPR: 112
+  mergedPR: 2940
+  openPR: 111
   closedIssue: 1746
   openIssue: 55
-  commit: 7193
+  commit: 7194
 ---
 path: /home/runner/.x-repo/github.com/secdev/scapy
-collectedAt: 2027-01-01T06:56:11Z
+collectedAt: 2027-01-02T06:17:42Z
 loc:
   Python:
     code: 224134
-    comments: 18982
+    comments: 18985
     blanks: 36820
     files: 416
   ReStructuredText:
@@ -155,7 +155,7 @@ loc:
     files: 1
 total:
   code: 235074
-  comments: 19900
+  comments: 19903
   blanks: 40554
   files: 505
 ---
